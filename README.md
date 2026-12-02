@@ -276,6 +276,7 @@ Serial Number Reader: https://github.com/JordyThery/Serial-Number-Reader<br />
 Setup Your Mac: https://github.com/setup-your-mac/Setup-Your-Mac<br />
 SF Icons: https://github.com/aanklewicz/SFIcons<br />
 Slack: https://slack.com/downloads/osx<br />
+SnapApp: https://snapapp.im/support-teams-mac<br />
 SOFA: https://sofa.macadmins.io/<br />
 Stronghold: https://github.com/alichtman/stronghold<br />
 Sublime Text: https://www.sublimetext.com/<br />
