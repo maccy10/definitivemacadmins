@@ -228,6 +228,7 @@ Low Profile: https://github.com/ninxsoft/LowProfile<br />
 M.A.C.E. macOS Advanced Compliance Editor: https://github.com/mace-app/mace<br />
 MacAdmins Open Source (macadmins.io): https://github.com/macadmins/macadmins.io<br />
 MacAdmins Opensource Tools: https://github.com/macadmins<br />
+Mac Automation Doctor Free: https://github.com/jgilles97-ctrl/mac-automation-doctor<br />
 MacDNA: https://github.com/jhbush/Arek/tree/master/Development/MacDNA%20Menulet<br />
 MacDown: https://macdown.uranusjr.com/<br />
 MacSaver Builder: https://github.com/GetInfo-ACN/MacSaverBuilder<br />
