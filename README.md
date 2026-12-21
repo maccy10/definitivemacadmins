@@ -393,7 +393,8 @@ NHS Digital Cyber Alerts Feed: https://digital.nhs.uk/feed/cyber-alerts-feed.xml
 
 ## 📺 YouTube/Video Channels<br />
 ### Conferences & Events<br />
-JNUC 2025: https://www.youtube.com/playlist?list=PLlxHm_Px-Ie0DkjJe6xzYhFhwIn2SUhHJ<br />
+JNUC 2025 Playlist: https://www.youtube.com/playlist?list=PLlxHm_Px-Ie0DkjJe6xzYhFhwIn2SUhHJ<br />
+JNUC 2026 Playlist: https://www.youtube.com/playlist?list=PLNZVW2S9xN78<br />
 MacAD.UK: https://www.youtube.com/@MacADUK<br />
 MacAdmins Conference: https://www.youtube.com/@MacAdmins<br />
 Mac Admins Europe: https://www.youtube.com/@MacAdminsEU<br />
