@@ -186,6 +186,8 @@ Checkpoint: https://github.com/JordyThery/Checkpoint<br />
 CodeLobster: https://codelobster.com/<br />
 Coderunner 4: https://coderunnerapp.com/download<br />
 Composer: https://www.jamf.com/products/jamf-composer/<br />
+Contour: https://github.com/macadmins/contour<br />
+DDM OS Reminder: https://github.com/dan-snelson/DDM-OS-Reminder<br />
 Desktoppr: https://github.com/scriptingosx/desktoppr<br />
 DFU Blaster:  https://bitbucket.org/twocanoes/dfu-blaster-public/downloads<br />
 DFUUtility: https://github.com/thehallifax/DFUUtility<br />
@@ -194,6 +196,7 @@ ELEVATE24: https://www.jigsaw24.com/solutions/automation-and-tooling/elevate24<b
 erase-install: https://github.com/grahampugh/erase-install<br />
 Escrow Buddy: https://github.com/macadmins/escrow-buddy<br />
 File radars early and often: The importance of feedback | iMore: https://www.imore.com/radar-or-gtfo<br />
+Get JAMF DDM Info: https://github.com/ScottEKendall/JAMF-Pro-Scripts/blob/main/JAMFGetDDMInfo/README.md<br />
 getmacosipsws.py: https://github.com/munki/macadmin-scripts<br />
 Giphy Capture: https://itunes.apple.com/us/app/giphy-capture-the-gif-maker/id668208984?mt=12<br />
 Google Keep: https://www.google.com/keep/<br />
@@ -205,6 +208,7 @@ Icons.app: https://github.com/SAP/macOS-icon-generator<br />
 iMazing Profile Editor: https://imazing.com/profile-editor<br />
 installinstallmacos.py: https://github.com/munki/macadmin-scripts<br />
 Intune Onboard: https://github.com/JordyThery/IntuneOnboard<br />
+Intuneomator: https://github.com/gilburns/Intuneomator<br />
 Jamf Automation & Webhook Assistant (JAWA): https://github.com/jamf/JAWA<br />
 Jamf Check: https://github.com/txhaflaire/JamfCheck<br />
 Jamf Compliance Editor: https://trusted.jamf.com/docs/establishing-compliance-baselines<br />
@@ -218,6 +222,7 @@ Jamf Migrator: https://github.com/jamf/JamfMigrator<br />
 Jamf Open Source:https://github.com/jamf<br />
 Jamf PPPC Utility: https://github.com/jamf/PPPC-Utility<br />
 Jamf Pro Policy Cheat Sheet: https://oit.ncsu.edu/help-support/apple/jamf-pro/jamf-pro-policy-cheat-sheet/#time<br />
+Jamf Pro SDK for Python: https://github.com/macadmins/jamf-pro-sdk-python<br />
 Jamf Protect repository: https://github.com/jamf/jamfprotect<br />
 Jamf Recipe Maker: https://grahamrpugh.com/2022/05/03/jamf-recipe-maker.html<br />
 Jamf Replicator: https://github.com/jamf/Replicator<br />
@@ -226,6 +231,7 @@ Just Upgrade and Migrate to Intune: http://github.com/pathaksomesh06/JUMP-IN<br 
 Kilobat: https://kilobat.app/<br />
 Low Profile: https://github.com/ninxsoft/LowProfile<br />
 M.A.C.E. macOS Advanced Compliance Editor: https://github.com/mace-app/mace<br />
+MacAdmins osquery Extension: https://github.com/macadmins/osquery-extension<br />
 MacAdmins Open Source (macadmins.io): https://github.com/macadmins/macadmins.io<br />
 MacAdmins Opensource Tools: https://github.com/macadmins<br />
 Mac Automation Doctor Free: https://github.com/jgilles97-ctrl/mac-automation-doctor<br />
@@ -254,6 +260,7 @@ Particulars: https://particulars.app<br />
 Patchomator: https://github.com/Mac-Nerd/patchomator<br />
 Payload Free Printer Package Creator: https://github.com/rtrouton/payload-free_package_printer_generator<br />
 Payload-Free Package Creator: https://github.com/rtrouton/Payload-Free-Package-Creator<br />
+Pique: https://github.com/macadmins/pique<br />
 Plist Buddy Finder: https://github.com/8ta4/plist<br />
 Postman: https://www.postman.com/downloads/<br />
 PPPC Utility: https://github.com/jamf/PPPC-Utility<br />
@@ -264,11 +271,13 @@ Prune: https://github.com/BIG-RAT/Prune<br />
 Pure Bash Bible: https://github.com/dylanaraps/pure-bash-bible<br />
 Push Diagnostics: https://twocanoes.com/products/mac/push-diagnostics<br />
 Recategorizer: https://github.com/sheagcraig/Recategorizer<br />
+Recipe Robot: https://github.com/homebysix/recipe-robot<br />
 Rectangle: https://rectangleapp.com/<br />
 Rob Schroeder Jamf Pro Extension Attributes: https://github.com/robjschroeder/Jamf-Extension-Attributes<br />
 S.U.P.E.R.M.A.N.: https://github.com/Macjutsu/super<br />
 SAP Icons: https://github.com/SAP/macOS-icon-generator<br />
 SAP Privileges: https://github.com/SAP/macOS-enterprise-privileges<br />
+Santa: https://github.com/northpolesec/santa<br />
 Save up to 25% PKG File Size: http://scriptingosx.com/2021/10/save-up-to-25-pkg-file-size-with-this-weird-monterey-trick/<br />
 Script2Pkg: https://github.com/SAP/script-to-package-tool-for-macos<br />
 scriptorium: https://github.com/Honestpuck/scriptorium<br />
@@ -289,6 +298,7 @@ Tart - macOS and Linux VMs on Apple Silicon: https://tart.run<br />
 Taskade: https://taskade.com/<br />
 Telepod, MacOnboardingMate: https://www.agnosys.com/logiciels/<br />
 The MUT: https://apps.apple.com/us/app/the-mut/id1133234759<br />
+Third-Party-Patcher: https://github.com/gilburns/Third-Party-Patcher<br />
 Trello: https://trello.com/<br />
 umad: https://github.com/macadmins/umad<br />
 Uninstaller: https://github.com/erikstam/uninstaller<br />
@@ -305,9 +315,14 @@ Yo: https://github.com/sheagcraig/yo<br />
 ## 🎓 Learning & Documentation<br />
 Apple Shell Scripting Guide: https://developer.apple.com/library/archive/documentation/OpenSource/Conceptual/ShellScripting/shell_scripts/shell_scripts.html<br />
 ComputerWorld: Upskilling for Apple IT Admins: https://www.computerworld.com/article/3625379/for-apple-it-admins-the-new-year-means-its-a-good-time-to-upskill.html<br />
+Declarative ESP Framework – swiftDialog and Installomator: https://mintworks.ai/writing/declarative-esp-swiftdialog/<br />
 HCS Technology Group White Papers: https://hcsonline.com/support/white-papers<br />
+Installomator Presentations: https://github.com/Installomator/Installomator/wiki/Presentations<br />
+Installomator Tools & Projects: https://github.com/Installomator/Installomator/wiki/Tools-and-Projects/d4c0f4b6420452d88ab760c52eb994cc28ea2993<br />
+IntuneMacAdmins Documentation: https://docs.intunemacadmins.com/<br />
 MacAdmin.info (Start Here): https://www.macadmin.info/<br />
 MacAdmins Documentation: https://macadminsdoc.readthedocs.io/en/master/<br />
+Open Intune Baseline – macOS: https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/wiki/macos-readme/home<br />
 Scripting JAMF Best Practices: https://scriptingosx.com/jnuc2020/<br />
 
 ## 🛡️ Security & Compliance<br />
@@ -318,6 +333,7 @@ macOS Security Compliance Project - Apple Support: https://support.apple.com/gui
 mSCP: https://pages.nist.gov/macos_security/<br />
 NIST macOS Security Compliance Project: https://csrc.nist.gov/publications/detail/sp/800-219/final<br />
 NIST Vulnerability Data Feeds (RSS): https://nvd.nist.gov/vuln/data-feeds#RSS<br />
+North Pole Security: https://northpole.security/<br />
 SOFA (Security RSS): https://sofa.macadmins.io/v1/rss_feed.xml<br />
 
 ## 🤝 Communities, User Groups & Social<br />
