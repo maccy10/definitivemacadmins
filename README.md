@@ -87,6 +87,7 @@ Wi-Fi roaming support: https://support.apple.com/guide/deployment/wi-fi-roaming-
 Wi-Fi specifications for Apple devices: https://support.apple.com/guide/deployment/wi-fi-specifications-for-apple-devices-dep268652e6c/web<br />
 
 ## 📝 Blogs & Articles<br />
+How to Remote Control Another Mac on the Same Network: https://dartshell.com/blogs/mac-to-mac-screen-sharing<br />
 Anthony Darlow: https://cantscript.com/<br />
 AOFA Adobe Overview Feed: https://github.com/cocopuff2u/aofa<br />
 Big Mac Admin: https://bigmacadmin.wordpress.com<br />
